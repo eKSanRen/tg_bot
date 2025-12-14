@@ -1,0 +1,13 @@
+TIME_TYPE_NOW = 1
+TIME_TYPE_NEXT_DAY_ZERO = 2
+
+LEVEL_ACCOUNT = 'account'
+LEVEL_CAMPAIGN = 'campaign'
+LEVEL_AD_SET = 'adset'
+LEVEL_AD = 'ad'
+
+CMD_TYPE_BUDGET = 'budget'
+CMD_TYPE_PAUSE = 'pause'
+CMD_TYPE_START = 'start'
+CMD_TYPE_DELETE = 'delete'
+CMD_TYPE_CREATE = 'create'

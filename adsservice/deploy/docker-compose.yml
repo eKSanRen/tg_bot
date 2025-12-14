@@ -1,0 +1,14 @@
+services:
+  adsservice-notify:
+    container_name: adsservice-notify
+    environment:
+      w_env: prod
+      l_name: prod
+    build:
+      context: ../
+      dockerfile: deploy/Dockerfile
+    restart: unless-stopped
+    # 使用端口映射替代host网络模式
+    ports:
+      - "7003:7003"
+

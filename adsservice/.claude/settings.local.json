@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git branch:*)",
+      "Read(//e/ads/ads_mini_unit/control/adsservice/service/**)",
+      "Bash(\"C:\\Users\\asus\\.conda\\envs\\ads_notify\\python.exe\" main.py)",
+      "Bash(ping:*)",
+      "Bash(\"C:\\Users\\asus\\.conda\\envs\\ads_notify\\python.exe\" -c \"import sys; sys.path.insert(0, ''.''); from service.ad_notify_service import AdNotifyService; print(''✅ 导入成功'')\")",
+      "Bash(\"C:\\Users\\asus\\.conda\\envs\\ads_notify\\python.exe\" -c \"import sys; sys.path.insert(0, ''.''); from service.ad_notify_service import AdNotifyService; print(''Import successful'')\")",
+      "Bash(\"C:\\Users\\asus\\.conda\\envs\\ads_notify\\python.exe\" test_rate_limit.py)",
+      "Bash(del test_rate_limit.py)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

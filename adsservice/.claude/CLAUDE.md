@@ -1,0 +1,1 @@
+. The virtual environment name of conda for this project is ads_notify.

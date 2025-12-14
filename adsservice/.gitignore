@@ -1,0 +1,12 @@
+**/__pycache__
+**/cachefile
+**.logs
+**.log
+**.pkl
+**.png
+**.jpg
+**.jpeg
+**.mp4
+**.avi
+log
+.idea
